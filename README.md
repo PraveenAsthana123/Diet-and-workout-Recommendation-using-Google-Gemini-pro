@@ -1,56 +1,70 @@
 # Diet-and-workout-Recommendation-using-Google-Gemini-pro
-Elevate your health journey with our Diet &amp; Workout Recommendation System on Google Gemini Pro! Personalized suggestions based on age, Gender, height, weight, region, dietary preferences, allergies, and health conditions. Optimize your well-being effortlessly!
 
-## Key Features
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-- **Personalized recommendations:** Generates diet and workout plans customized to individual needs and preferences.
-- **AI-powered insights:** Utilizes Google Gemini Pro's advanced language capabilities to provide comprehensive and informative recommendations.
-- **User-friendly interface:** Streamlined interaction through a simple and intuitive interface.
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-## Technologies Used
+## At a glance
 
-- **Streamlit:** Framework for building web applications in Python.
-- **Google Gemini Pro API:** Access to Google AI's text-generating capabilities.
-- **Langchain:** Library for interacting with Google AI models.
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-## Flowchart: Using Google Gemini Pro API Key in Diet and Workout Recommendation Project
+## Run it
 
-**Start**
+```bash
+npm install
+```
 
-**--> User inputs preferences** - Age - Weight -Food type - Gender - Veg or Non-Veg - Region - State
+Default URL: NOT DOCUMENTED (no -p in scripts)
 
-**--> Prepare request for Gemini Pro API** - Format user input into structured API request - Include prompts and parameters as needed
+## Configuration
 
-**--> Send request to Gemini Pro API** - Use Langchain library or other method - Submit request with API key
+Environment variable names read by the code (copy `.env.example`, fill values yourself; never commit secrets):
 
-**--> Receive response from Gemini Pro API** - API processes request - Generates text output with recommendations
+- `GOOGLE_API_KEY`
 
-**--> Parse and format response** - Extract relevant information: - Food suggestions - Workout - Fitness tips.
-
-**--> Present recommendations to user** - Display information in Streamlit interface
-
-**--> (Optional) Offer additional functionalities** - Adjust preferences - Refine recommendations - Track progress - Access other diet/workout features
-
-**End**
+## Pages
 
 
-## Demo
+## API routes
 
-![88bc7558-2a0e-41cf-98db-594cca9cbcaa](https://github.com/m-rishab/Diet-and-workout-Recommendation-using-Google-Gemini-pro/assets/113618652/d70340d6-e32b-486d-b7cb-dfaa17b62d7a)
+None found.
 
-## Live Project
+## Technology stack
 
-[https://diet-and-workout-recommendation-using-app-gemini-pro.streamlit.app/](https://diet-and-workout-recommendation-using-app-gemini-pro.streamlit.app/)
 
-## Setup and Usage
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-1. Obtain a Google Gemini Pro API key.
-2. **Install required libraries:**
+## Architecture
 
-   ```bash
-   pip install "library"
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-## Run the Streamlit app:
+### Request flow
 
-  ````Bash
-  streamlit run app.py   
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
